@@ -1,0 +1,2 @@
+{"id": "demo_1", "problem": "What is $1+1$? Answer with an integer from 0 to 99999.", "answer": 2}
+{"id": "demo_2", "problem": "What is $3 \\times 4$? Answer with an integer from 0 to 99999.", "answer": 12}

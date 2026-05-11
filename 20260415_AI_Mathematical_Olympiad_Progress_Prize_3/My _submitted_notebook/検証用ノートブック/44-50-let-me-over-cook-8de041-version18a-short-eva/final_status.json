@@ -1,0 +1,8 @@
+{
+  "finished_at_utc": "2026-04-14 06:10:24",
+  "total_elapsed_sec": 5282.290955781937,
+  "global_time_limit_sec": 17400,
+  "stop_reason": null,
+  "num_problem_results": 16,
+  "per_problem_diagnostics_jsonl": "/kaggle/working/version18a_short_eval_outputs/20260414_044222/per_problem_diagnostics.jsonl"
+}

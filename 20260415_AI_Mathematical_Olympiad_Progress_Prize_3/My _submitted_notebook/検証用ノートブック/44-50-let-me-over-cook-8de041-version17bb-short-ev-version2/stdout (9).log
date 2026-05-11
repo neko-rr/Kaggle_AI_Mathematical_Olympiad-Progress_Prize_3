@@ -1,0 +1,19 @@
+
+Problem: A tournament is held with $2^{20}$ runners each of which has a different running speed. In each race, two runners compete against each other with the faster runner always winning the race. The competition consists of $20$ rounds with each runner starting with a score of $0$. In each round, the runners are paired in such a way that in each pair, both runners have the same score at the beginning of the round. The winner of each race in the $i^{\text{th}}$ round receives $2^{20-i}$ points and the loser gets no points.
+
+At the end of the tournament, we rank the competitors according to their scores. Let $N$ denote the number of possible orderings of the competitors at the end of the tournament. Let $k$ be the largest positive integer such that $10^k$ divides $N$. What is the remainder when $k$ is divided by $10^{5}$?
+
+V16d explicit hints: ['sign=positive']
+Budget: 660.00 seconds | SafeLeft: 16991.93 | Reserved: 630.00
+
+Baseline summary: answers=4 | top_votes=4 | candidate_count=1 | vote_margin=4 | score_gap_ratio=1.000 | python_errors=True | forced_light_mode=False
+V16d heavy gate: triggered=False | gate_reason=stable_majority | skipped_reason=no_uncertainty_signal | top_votes=4 | vote_margin=4 | candidate_count=1 | score_gap_ratio=1.000 | python_error_flag=True | adj_disagree=False | safe_time_left_at_gate=16991.93 | budget_at_gate=660.00 | heavy_budget_sec=0.00 | role_prompt_variant=v16d_default
+V16d observability: heavy_planned=False | heavy_executed=False | heavy_candidate_present=False | verifier_invoked=False | verifier_switched=False | offbyone_meta=skipped | narrow_audit=False
+V17 sandbox band summary: center=21818 | band=28 | raw=57 | kept=57 | timeout=10.0
+V17 scoring [pre_submit_merge]: pool=57 pick=21818 score=8.8529
+V17 scoring detail [pre_submit_merge]: 21818:total=8.853(base=6.353,cons=2.500,mod=0.000); 21790:total=2.520(base=0.020,cons=2.500,mod=0.000); 21791:total=2.520(base=0.020,cons=2.500,mod=0.000); 21792:total=2.520(base=0.020,cons=2.500,mod=0.000); 21793:total=2.520(base=0.020,cons=2.500,mod=0.000)
+
+Final Answer: 21818
+
+Remaining problems estimate: 7
+

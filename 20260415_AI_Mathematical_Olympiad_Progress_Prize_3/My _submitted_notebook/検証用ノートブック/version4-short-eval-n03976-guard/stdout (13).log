@@ -1,0 +1,12 @@
+
+Problem: Let $f \colon \mathbb{Z}_{\geq 1} \to \mathbb{Z}_{\geq 1}$ be a function such that for all positive integers $m$ and $n$, 
+\begin{equation*}
+    f(m) + f(n) = f(m + n + mn).
+\end{equation*}
+Across all functions $f$ such that $f(n) \leq 1000$ for all $n \leq 1000$, how many different values can $f(2024)$ take?
+
+Budget: 900.00 seconds | Deadline: 1776161746.11
+
+
+Final Answer: 580
+

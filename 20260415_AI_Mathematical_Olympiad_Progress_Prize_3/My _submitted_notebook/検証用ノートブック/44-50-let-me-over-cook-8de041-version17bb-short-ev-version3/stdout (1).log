@@ -1,0 +1,34 @@
+
+Problem: Let $n \geq 6$ be a positive integer. We call a positive integer $n$-Norwegian if it has three distinct positive divisors whose sum is equal to $n$. Let $f(n)$ denote the smallest $n$-Norwegian positive integer. Let $M=3^{2025!}$ and for a non-negative integer $c$ define 
+\begin{equation*}
+    g(c)=\frac{1}{2025!}\left\lfloor \frac{2025! f(M+c)}{M}\right\rfloor.
+\end{equation*}
+We can write 
+\begin{equation*}
+    g(0)+g(4M)+g(1848374)+g(10162574)+g(265710644)+g(44636594)=\frac{p}{q}
+\end{equation*}
+where $p$ and $q$ are coprime positive integers. What is the remainder when $p+q$ is divided by $99991$?
+
+V16d explicit hints: ['sign=positive']
+Budget: 660.00 seconds | SafeLeft: 13745.57 | Reserved: 360.00
+
+Baseline summary: answers=3 | top_votes=1 | candidate_count=3 | vote_margin=0 | score_gap_ratio=0.028 | python_errors=True | forced_light_mode=False
+V16d heavy gate: triggered=True | gate_reason=single_vote_top | skipped_reason=insufficient_problems_remaining_buffer | top_votes=1 | vote_margin=0 | candidate_count=3 | score_gap_ratio=0.028 | python_error_flag=True | adj_disagree=False | safe_time_left_at_gate=13745.57 | budget_at_gate=660.00 | heavy_budget_sec=0.00 | role_prompt_variant=v16d_default
+V16d observability: heavy_planned=True | heavy_executed=False | heavy_candidate_present=False | verifier_invoked=False | verifier_switched=False | offbyone_meta=skipped | narrow_audit=False
+V17 planner stage start: budget=26.00s | retries=1 | preview_candidates=7
+V17 planner try 1/2 seed=4100
+V17 planner raw text empty
+V17 planner parse skipped: empty text or disabled
+V17 planner try 2/2 seed=4101
+V17 planner raw text empty
+V17 planner parse skipped: empty text or disabled
+V17 planner fallback: JSON unavailable, trying simple solver once
+V17 planner fallback failed: no simple answer
+V17 sandbox band summary: center=89097 | band=28 | raw=57 | kept=57 | timeout=10.0
+V17 scoring [pre_submit_merge]: pool=59 pick=89097 score=4.3263
+V17 scoring detail [pre_submit_merge]: 89097:total=4.326(base=1.826,cons=2.500,mod=0.000); 51379:total=4.280(base=1.780,cons=2.500,mod=0.000); 23:total=4.270(base=1.770,cons=2.500,mod=0.000); 89069:total=2.520(base=0.020,cons=2.500,mod=0.000); 89070:total=2.520(base=0.020,cons=2.500,mod=0.000)
+
+Final Answer: 89097
+
+Remaining problems estimate: 4
+

@@ -1,0 +1,5 @@
+﻿policy,reference_correct,reference_total,hard50_correct,hard50_total,short_total_correct,short_total,guard_correct,guard_total,recovery_correct,recovery_total,n00490_correct,recovery_improved_vs_baseline,gate_pass,guard_correct_vs_v4
+baseline_v4_replay,9,10,4,6,13,16,4,4,0,2,True,False,False,0
+n03976_guard,9,10,4,6,13,16,4,4,0,2,True,False,False,0
+n00559_offbyone,9,10,4,6,13,16,4,4,0,2,True,False,False,0
+n03976_guard_v2,9,10,4,6,13,16,4,4,0,2,True,False,False,0

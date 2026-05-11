@@ -1,0 +1,15 @@
+{
+  // 評価用の大量ログでファイルウォッチャーが詰まりやすい場合の緩和
+  "files.watcherExclude": {
+    "**/version*_eval_outputs/**": true,
+    "**/version14_eval_outputs/**": true,
+    "**/.git/objects/**": true
+  },
+  "search.exclude": {
+    "**/version*_eval_outputs/**": true,
+    "**/version14_eval_outputs/**": true
+  },
+  // ノートブックの巨大出力描画負荷を抑える（読み込みフリーズ対策）
+  "notebook.output.textLineLimit": 200,
+  "notebook.output.scrolling": true
+}

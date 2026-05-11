@@ -1,0 +1,21 @@
+
+Problem: Define a function $f \colon \mathbb{Z}_{\geq 1} \to \mathbb{Z}_{\geq 1}$ by
+\begin{equation*}
+    f(n) = \sum_{i = 1}^n \sum_{j = 1}^n j^{1024} \left\lfloor\frac1j + \frac{n-i}{n}\right\rfloor.
+\end{equation*}
+Let $M=2 \cdot 3 \cdot 5 \cdot 7 \cdot 11 \cdot 13$ and let $N = f{\left(M^{15}\right)} - f{\left(M^{15}-1\right)}$. Let $k$ be the largest non-negative integer such that $2^k$ divides $N$. What is the remainder when $2^k$ is divided by $5^7$?
+
+V16d explicit hints: ['sign=nonnegative']
+Budget: 660.00 seconds | SafeLeft: 17063.71 | Reserved: 720.00
+
+Baseline summary: answers=4 | top_votes=4 | candidate_count=1 | vote_margin=4 | score_gap_ratio=1.000 | python_errors=True | forced_light_mode=False
+V16d heavy gate: triggered=False | gate_reason=stable_majority | skipped_reason=no_uncertainty_signal | top_votes=4 | vote_margin=4 | candidate_count=1 | score_gap_ratio=1.000 | python_error_flag=True | adj_disagree=False | safe_time_left_at_gate=17063.71 | budget_at_gate=660.00 | heavy_budget_sec=0.00 | role_prompt_variant=v16d_default
+V16d observability: heavy_planned=False | heavy_executed=False | heavy_candidate_present=False | verifier_invoked=False | verifier_switched=False | offbyone_meta=skipped | narrow_audit=False
+V17 sandbox band summary: center=32951 | band=28 | raw=57 | kept=57 | timeout=10.0
+V17 scoring [pre_submit_merge]: pool=57 pick=32951 score=9.9332
+V17 scoring detail [pre_submit_merge]: 32951:total=9.933(base=8.433,cons=1.500,mod=0.000); 32923:total=1.520(base=0.020,cons=1.500,mod=0.000); 32924:total=1.520(base=0.020,cons=1.500,mod=0.000); 32925:total=1.520(base=0.020,cons=1.500,mod=0.000); 32926:total=1.520(base=0.020,cons=1.500,mod=0.000)
+
+Final Answer: 32951
+
+Remaining problems estimate: 8
+

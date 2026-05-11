@@ -1,0 +1,6 @@
+﻿Attempt,Response Length,Python Calls,Python Errors,Entropy,Answer
+8,2001,0,0,0.902,15
+2,3001,0,0,0.958,15
+1,8172,7,0,0.882,15
+7,10472,8,0,0.793,42
+5,10805,1,0,0.914,15

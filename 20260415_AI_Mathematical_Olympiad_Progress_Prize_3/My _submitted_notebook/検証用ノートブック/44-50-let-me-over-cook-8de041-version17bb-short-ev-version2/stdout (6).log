@@ -1,0 +1,16 @@
+
+Problem: Let $ABC$ be an acute-angled triangle with integer side lengths and $AB<AC$. Points $D$ and $E$ lie on segments $BC$ and $AC$, respectively, such that $AD=AE=AB$. Line $DE$ intersects $AB$ at $X$. Circles $BXD$ and $CED$ intersect for the second time at $Y \neq D$. Suppose that $Y$ lies on line $AD$. There is a unique such triangle with minimal perimeter. This triangle has side lengths $a=BC$, $b=CA$, and $c=AB$. Find the remainder when $abc$ is divided by $10^{5}$.
+
+Budget: 660.00 seconds | SafeLeft: 17220.00 | Reserved: 810.00
+
+Baseline summary: answers=6 | top_votes=4 | candidate_count=2 | vote_margin=2 | score_gap_ratio=0.491 | python_errors=True | forced_light_mode=False
+V16d heavy gate: triggered=True | gate_reason=python_errors_with_split_votes | skipped_reason=insufficient_problems_remaining_buffer | top_votes=4 | vote_margin=2 | candidate_count=2 | score_gap_ratio=0.491 | python_error_flag=True | adj_disagree=False | safe_time_left_at_gate=17220.00 | budget_at_gate=660.00 | heavy_budget_sec=0.00 | role_prompt_variant=v16d_default
+V16d observability: heavy_planned=True | heavy_executed=False | heavy_candidate_present=False | verifier_invoked=False | verifier_switched=False | offbyone_meta=skipped | narrow_audit=False
+V17 sandbox band summary: center=336 | band=28 | raw=57 | kept=57 | timeout=10.0
+V17 scoring [pre_submit_merge]: pool=58 pick=336 score=7.8493
+V17 scoring detail [pre_submit_merge]: 336:total=7.849(base=7.849,cons=0.000,mod=0.000); 2688:total=3.986(base=3.986,cons=0.000,mod=0.000); 308:total=0.020(base=0.020,cons=0.000,mod=0.000); 309:total=0.020(base=0.020,cons=0.000,mod=0.000); 310:total=0.020(base=0.020,cons=0.000,mod=0.000)
+
+Final Answer: 336
+
+Remaining problems estimate: 9
+

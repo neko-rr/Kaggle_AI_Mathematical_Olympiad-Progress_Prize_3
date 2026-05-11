@@ -1,0 +1,25 @@
+
+Problem: Alice and Bob are each holding some integer number of sweets. Alice says to Bob: ``If we each added the number of sweets we're holding to our (positive integer) age, my answer would be double yours. If we took the product, then my answer would be four times yours.'' Bob replies: ``Why don't you give me five of your sweets because then both our sum and product would be equal.'' What is the product of Alice and Bob's ages?
+
+V16d explicit hints: ['sign=positive']
+Budget: 660.00 seconds | SafeLeft: 15238.13 | Reserved: 270.00
+
+Baseline summary: answers=4 | top_votes=4 | candidate_count=1 | vote_margin=4 | score_gap_ratio=1.000 | python_errors=False | forced_light_mode=False
+
+High-confidence baseline: 50 (V17 python scoring applied)
+
+V16d heavy gate: triggered=False | gate_reason=high_confidence | skipped_reason=high_confidence | top_votes=4 | vote_margin=4 | candidate_count=1 | score_gap_ratio=1.000 | python_error_flag=False | safe_time_left_at_gate=15238.13 | budget_at_gate=660.00 | heavy_budget_sec=0.00 | role_prompt_variant=v16d_default
+V16d observability: heavy_planned=False | heavy_executed=False | heavy_candidate_present=False | verifier_invoked=False | verifier_switched=False | offbyone_meta=skipped | narrow_audit=False
+V17 planner stage start: budget=26.00s | retries=1 | preview_candidates=5
+V17 planner try 1/2 seed=4100
+V17 planner raw text empty
+V17 planner parse skipped: empty text or disabled
+V17 planner try 2/2 seed=4101
+V17 planner raw text empty
+V17 planner parse skipped: empty text or disabled
+V17 planner fallback: JSON unavailable, trying simple solver once
+V17 planner fallback accepted simple answer: 50
+V17 scoring [high_confidence]: pool=5 pick=50 score=10.5192
+V17 scoring detail [high_confidence]: 50:total=10.519(base=8.019,cons=2.500,mod=0.000); 48:total=2.520(base=0.020,cons=2.500,mod=0.000); 49:total=2.520(base=0.020,cons=2.500,mod=0.000); 51:total=2.520(base=0.020,cons=2.500,mod=0.000); 52:total=2.520(base=0.020,cons=2.500,mod=0.000)
+Remaining problems estimate: 3
+

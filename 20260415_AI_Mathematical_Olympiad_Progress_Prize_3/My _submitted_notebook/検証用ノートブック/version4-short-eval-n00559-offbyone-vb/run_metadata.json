@@ -1,0 +1,52 @@
+{
+  "source_notebook": "version4-short-eval-n00559-offbyone-vb.ipynb",
+  "dataset_paths": {
+    "reference": "/kaggle/input/ai-mathematical-olympiad-progress-prize-3/reference.csv",
+    "hard50": "/kaggle/input/datasets/zfturbo/hard-math-problems-for-aimo-3/hard_50_math_problems_set_v6.csv"
+  },
+  "dataset_order": [
+    "reference",
+    "hard50"
+  ],
+  "dataset_limits": {
+    "reference": null,
+    "hard50": null
+  },
+  "shuffle_dataset_rows": false,
+  "shuffle_seed": 42,
+  "global_eval_time_limit_sec": 17400,
+  "global_stop_margin_sec": 300,
+  "problems_remaining_mode": "reset_per_dataset",
+  "comparison_target": "version12c_eval_compatible_subset",
+  "unsupported_version11b_metrics": [
+    "safe_left_sec",
+    "screening_budget_sec",
+    "deep_budget_sec",
+    "heavy_solver_budget_sec",
+    "heavy_review_budget_sec",
+    "light_review_verdict",
+    "heavy_solver_triggered",
+    "heavy_solver_attempts_config",
+    "heavy_review_triggered",
+    "parallel_review_triggered",
+    "review_stop_triggered",
+    "arbitration_*",
+    "verifier_*",
+    "rescue_*"
+  ],
+  "version4_specific_metrics": [
+    "answer_candidate_count",
+    "top_score",
+    "vote_margin",
+    "second_votes",
+    "prediction_is_zero",
+    "solver_avg_entropy",
+    "solver_max_entropy",
+    "solver_valid_answer_count",
+    "zero_prediction_rate",
+    "single_vote_rate",
+    "low_confidence_rate",
+    "python_error_rate"
+  ],
+  "started_at_utc": "2026-04-14 21:28:19"
+}

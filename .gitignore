@@ -1,0 +1,39 @@
+# --- Python / 仮想環境 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+.env
+.env.*
+!.env.example
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# --- 評価・実験の巨大出力（ライセンス・リポジトリ肥大化対策） ---
+**/version4_eval_outputs/
+**/version*_eval_outputs/
+**/*_eval_outputs/
+**/version14_eval_outputs/
+**/version16*_eval_outputs/
+**/version17*_eval_outputs/
+**/version18*_eval_outputs/
+
+# vLLM / サーバログ
+**/vllm_server.log
+**/*_server.log
+
+# --- OS / IDE（.cursor はポートフォリオ用に追跡するため除外しない） ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- 秘匿・ローカル設定 ---
+*.pem
+.kaggle/
+kaggle.json

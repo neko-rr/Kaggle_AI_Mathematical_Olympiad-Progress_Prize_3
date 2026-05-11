@@ -1,0 +1,42 @@
+{
+  "source_notebook": "44-50-let-me-over-cook-8de041-version17BB-short-eval.ipynb",
+  "runtime_guard": {
+    "solve_problem": "_version17_solve_problem",
+    "role_config": "_version17_get_role_config",
+    "v17_enable_planner": false,
+    "v17_sandbox_bruteforce_band": 28,
+    "v16d_score_gap_escalation": 0.09
+  },
+  "dataset_paths": {
+    "reference": "/kaggle/input/ai-mathematical-olympiad-progress-prize-3/reference.csv",
+    "hard50": "/kaggle/input/datasets/zfturbo/hard-math-problems-for-aimo-3/hard_50_math_problems_set_v6.csv"
+  },
+  "dataset_order": [
+    "reference",
+    "hard50"
+  ],
+  "dataset_limits": {
+    "reference": null,
+    "hard50": null
+  },
+  "shuffle_dataset_rows": false,
+  "shuffle_seed": 42,
+  "global_eval_time_limit_sec": 17400,
+  "global_stop_margin_sec": 60,
+  "problems_remaining_mode": "reset_per_dataset",
+  "verifier_config": {
+    "verifier_timeout": 16.0,
+    "verifier_dual_timeout": 0.0,
+    "verifier_min_safe_left": 2100,
+    "enable_parallel_verifier": false,
+    "select_answer_min_votes": 1,
+    "select_answer_min_answers": 1,
+    "rescue_reviewer_timeout": 45.0,
+    "rescue_reviewer_min_safe_left": 3600,
+    "rescue_reviewer_min_problems_remaining": 6,
+    "rescue_reviewer_max_calls": 2,
+    "rescue_reviewer_max_total_time": 90.0,
+    "rescue_reviewer_seed_offset": 3000
+  },
+  "started_at_utc": "2026-04-13 11:35:42"
+}

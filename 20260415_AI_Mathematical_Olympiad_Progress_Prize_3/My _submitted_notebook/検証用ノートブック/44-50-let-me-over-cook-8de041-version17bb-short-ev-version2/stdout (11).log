@@ -1,0 +1,18 @@
+
+Problem: Let $ABC$ be a triangle with $AB \neq AC$, circumcircle $\Omega$, and incircle $\omega$. Let the contact points of $\omega$ with $BC$, $CA$, and $AB$ be $D$, $E$, and $F$, respectively. Let the circumcircle of $AFE$ meet $\Omega$ at $K$ and let the reflection of $K$ in $EF$ be $K'$. Let $N$ denote the foot of the perpendicular from $D$ to $EF$. The circle tangent to line $BN$ and passing through $B$ and $K$ intersects $BC$ again at $T \neq B$. 
+    
+Let sequence $(F_n)_{n \geq 0}$ be defined by $F_0 = 0$, $F_1 = 1$ and for $n \geq 2$, $F_n = F_{n-1} + F_{n-2}$. Call $ABC$ $n$\emph{-tastic} if $BD = F_n$, $CD = F_{n+1}$, and $KNK'B$ is cyclic. Across all $n$-tastic triangles, let $a_n$ denote the maximum possible value of $\frac{CT \cdot NB}{BT \cdot NE}$. Let $\alpha$ denote the smallest real number such that for all sufficiently large $n$, $a_{2n} < \alpha$. Given that $\alpha = p + \sqrt{q}$ for rationals $p$ and $q$, what is the remainder when $\left\lfloor p^{q^p} \right\rfloor$ is divided by $99991$?
+
+Budget: 660.00 seconds | SafeLeft: 16748.12 | Reserved: 450.00
+
+Baseline summary: answers=4 | top_votes=4 | candidate_count=1 | vote_margin=4 | score_gap_ratio=1.000 | python_errors=True | forced_light_mode=False
+V16d heavy gate: triggered=False | gate_reason=stable_majority | skipped_reason=no_uncertainty_signal | top_votes=4 | vote_margin=4 | candidate_count=1 | score_gap_ratio=1.000 | python_error_flag=True | adj_disagree=False | safe_time_left_at_gate=16748.12 | budget_at_gate=660.00 | heavy_budget_sec=0.00 | role_prompt_variant=v16d_default
+V16d observability: heavy_planned=False | heavy_executed=False | heavy_candidate_present=False | verifier_invoked=False | verifier_switched=False | offbyone_meta=skipped | narrow_audit=False
+V17 sandbox band summary: center=57447 | band=28 | raw=57 | kept=57 | timeout=10.0
+V17 scoring [pre_submit_merge]: pool=57 pick=57447 score=8.9030
+V17 scoring detail [pre_submit_merge]: 57447:total=8.903(base=8.903,cons=0.000,mod=0.000); 57419:total=0.020(base=0.020,cons=0.000,mod=0.000); 57420:total=0.020(base=0.020,cons=0.000,mod=0.000); 57421:total=0.020(base=0.020,cons=0.000,mod=0.000); 57422:total=0.020(base=0.020,cons=0.000,mod=0.000)
+
+Final Answer: 57447
+
+Remaining problems estimate: 5
+
